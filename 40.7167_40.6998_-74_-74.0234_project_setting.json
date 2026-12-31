@@ -18,7 +18,8 @@
   "Left": -74.0234,
   "Right": -74,
   "OsmFilePath": "C:\\Users\\doubl\\Downloads\\manhattan\\40.7167_40.6998_-74_-74.0234.osm.pbf",
-  "BlockFilePath": "C:\\Users\\doubl\\Downloads\\manhattan\\40.7167_40.6998_-74_-74.0234.blocks",
+  "BlockFilePath": "C:\\Users\\doubl\\Downloads\\manhattan\\40.7167_40.6998_-74_-74.0234_census2020.blocks",
+  "BlockFilePaths": { "2020": "C:\\Users\\doubl\\Downloads\\manhattan\\40.7167_40.6998_-74_-74.0234_census2020.blocks" },
   "ElevationFilePath": "C:\\Users\\doubl\\Downloads\\manhattan\\40.7167_40.6998_-74_-74.0234.egrid",
   "OvertureFilePath": "",
   "Layers": []
